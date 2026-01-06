@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Kopi Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="download.jpg" alt="Logo Kopi Nusantara">
+                <h1>Kopi Nusantara</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="product.html">Produk</a></li>
+                    <li><a href="foto.html">Galeri</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>Galeri Foto</h2>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <p>Lihat koleksi foto produk, proses produksi, dan momen spesial kami bersama komunitas pecinta kopi.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="FOTO3.jpg" alt="Kebun Kopi" onclick="showPopup('Kebun Kopi di Gayo')">
+                    <p>Kebun Kopi Gayo</p>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="FOTO4.jpg" alt="Proses Roasting" onclick="showPopup('Proses Roasting Kopi')">
+                    <p>Proses Roasting</p>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="FOTO5 (2).jpg" alt="Packaging" onclick="showPopup('Packaging Produk')">
+                    <p>Packaging Produk</p>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="FOTO6.jpg" alt="Coffee Tasting" onclick="showPopup('Sesi Coffee Tasting')">
+                    <p>Coffee Tasting</p>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="FOTO7.jpg" alt="Petani Kopi" onclick="showPopup('Kerjasama dengan Petani')">
+                    <p>Kerjasama dengan Petani</p>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="FOTO8.jpg" alt="Workshop" onclick="showPopup('Workshop Barista')">
+                    <p>Workshop Barista</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Kopi Nusantara. All Rights Reserved.</p>
+            <p>Kontak: info@kopinusantara.com | WA: 0857-0930-3579.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

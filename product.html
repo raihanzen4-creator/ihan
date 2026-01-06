@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk Kami - Kopi Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="download.jpg" alt="Logo Kopi Nusantara">
+                <h1>Kopi Nusantara</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="product.html">Produk</a></li>
+                    <li><a href="foto.html">Galeri</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>Produk Kopi Kami</h2>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <!-- Tabel Produk -->
+            <h3>Daftar Produk</h3>
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Nama Produk</th>
+                        <th>Asal</th>
+                        <th>Karakteristik</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Arabica Gayo</td>
+                        <td>Aceh</td>
+                        <td>Body kental, rasa fruity</td>
+                        <td>Rp 85.000/250g</td>
+                    </tr>
+                    <tr>
+                        <td>Robusta Lampung</td>
+                        <td>Lampung</td>
+                        <td>Kuat, earthy, pahit seimbang</td>
+                        <td>Rp 65.000/250g</td>
+                    </tr>
+                    <tr>
+                        <td>Arabica Toraja</td>
+                        <td>Sulawesi</td>
+                        <td>Kompleks, spicy, full body</td>
+                        <td>Rp 95.000/250g</td>
+                    </tr>
+                    <tr>
+                        <td>Arabica Java</td>
+                        <td>Jawa Timur</td>
+                        <td>Smooth, chocolaty</td>
+                        <td>Rp 80.000/250g</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Form Pemesanan -->
+            <div class="order-form">
+                <h3>Form Pemesanan</h3>
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="email@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="produk">Pilih Produk:</label>
+                    <select id="produk">
+                        <option value="">-- Pilih Produk --</option>
+                        <option value="gayo">Arabica Gayo</option>
+                        <option value="lampung">Robusta Lampung</option>
+                        <option value="toraja">Arabica Toraja</option>
+                        <option value="java">Arabica Java</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="jumlah">Jumlah (pack):</label>
+                    <input type="number" id="jumlah" min="1" value="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="alamat">Alamat Pengiriman:</label>
+                    <textarea id="alamat" rows="3" placeholder="Masukkan alamat lengkap"></textarea>
+                </div>
+                
+                <button onclick="validateForm()" class="btn-primary">Kirim Pesanan</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Kopi Nusantara. All Rights Reserved.</p>
+            <p>Kontak: info@kopinusantara.com | WA: 0812-3456-7890</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
